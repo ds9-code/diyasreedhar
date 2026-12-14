@@ -151,17 +151,17 @@ a:hover { color: var(--accent); text-decoration-color: currentColor; }
 .card-text { flex: 1; min-width: 0; }
 .card-thumb {
   flex: none;
-  width: 148px;
-  aspect-ratio: 3 / 4;
+  width: 208px;
+  aspect-ratio: 3 / 2;
   object-fit: contain;
   background: #fff;
   border: 1px solid var(--card-border);
   border-radius: 6px;
 }
-.cards-media .card:has(.card-thumb) { min-height: 208px; }
+.cards-media .card:has(.card-thumb) { min-height: 152px; }
 .cards-media .card:has(.card-thumb) .card-thumb { position: absolute; left: 0; top: 11px; }
-.cards-media .card:has(.card-thumb) summary { padding-left: 162px; }
-.cards-media .card:has(.card-thumb) .card-body { padding-left: 162px; }
+.cards-media .card:has(.card-thumb) summary { padding-left: 222px; }
+.cards-media .card:has(.card-thumb) .card-body { padding-left: 222px; }
 .card-year { display: block; margin-bottom: 2px; font-size: 12px; color: var(--muted); }
 .card summary::-webkit-details-marker { display: none; }
 .card summary::after {
@@ -266,7 +266,7 @@ a:hover { color: var(--accent); text-decoration-color: currentColor; }
   .rows li { grid-template-columns: 1fr; gap: 0; padding: 4px 0; }
   #awards .cards { grid-template-columns: 1fr; column-gap: 0; }
   #awards .cards > li:nth-last-child(2) { border-bottom: 1px solid var(--rule); }
-  .card-thumb { width: 124px; }
+  .card-thumb { width: 100%; max-width: 340px; }
   .cards-media .card:has(.card-thumb) { min-height: 0; }
   .cards-media .card:has(.card-thumb) .card-thumb { position: static; }
   .cards-media .card:has(.card-thumb) summary { padding-left: 0; }
