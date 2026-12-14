@@ -367,7 +367,7 @@ html { scroll-padding-top: 72px; }
 .sidenav {
   position: sticky; top: 0; z-index: 20;
   margin: 0 0 28px; padding: 14px 0 16px;
-  background: color-mix(in srgb, var(--bg-top) 88%, transparent);
+  background: var(--bg-top);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
 }
 .sidenav-links { display: flex; flex-wrap: wrap; gap: 4px 30px; }
