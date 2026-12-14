@@ -13,12 +13,13 @@
       href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,700;1,6..72,400&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/css/site.css?v=22" />
+    <link rel="stylesheet" href="assets/css/site.css?v=23" />
   </head>
   <body>
     <div class="layout" id="about">
-      <aside class="profile">
+      <header class="profile">
         <img class="avatar" src="assets/images/headshot.jpg?v=2" alt="Diya Sreedhar" />
+        <div class="profile-text">
         <h1 class="name">Diya Sreedhar</h1>
         <p class="tagline">Computer Science and Statistics at Harvard.</p>
 
@@ -43,21 +44,22 @@
           </li>
         </ul>
 
-        <nav class="sidenav" aria-label="Sections">
-          <span class="sidenav-line" aria-hidden="true"></span>
-          <span class="sidenav-trail" aria-hidden="true"></span>
-          <span class="sidenav-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1c.9 6.4 4.7 10.1 11 11-6.3.9-10.1 4.6-11 11-.9-6.4-4.7-10.1-11-11 6.3-.9 10.1-4.6 11-11Z" /></svg></span>
-          <ul class="sidenav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#research">Research</a></li>
-            <li><a href="#entrepreneurship">Entrepreneurship</a></li>
-            <li><a href="#awards">Awards</a></li>
-            <li><a href="#writing">Writing</a></li>
-          </ul>
-        </nav>
 
         <p class="location">Cambridge, MA</p>
-      </aside>
+        </div>
+      </header>
+      <nav class="sidenav" aria-label="Sections">
+        <span class="sidenav-line" aria-hidden="true"></span>
+        <span class="sidenav-trail" aria-hidden="true"></span>
+        <span class="sidenav-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1c.9 6.4 4.7 10.1 11 11-6.3.9-10.1 4.6-11 11-.9-6.4-4.7-10.1-11-11 6.3-.9 10.1-4.6 11-11Z" /></svg></span>
+        <ul class="sidenav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#entrepreneurship">Entrepreneurship</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#writing">Writing</a></li>
+        </ul>
+      </nav>
 
       <main class="content">
         <section class="section">
@@ -483,9 +485,9 @@
             a.classList.toggle("is-active", on);
             if (on) active = a;
           });
-          const y = active.offsetTop + active.offsetHeight / 2;
-          star.style.transform = "translateY(" + (y - 9) + "px)";
-          trail.style.height = Math.max(0, y - 4) + "px";
+          const x = active.offsetLeft + active.offsetWidth / 2;
+          star.style.transform = "translateX(" + (x - 9) + "px)";
+          trail.style.width = Math.max(0, x) + "px";
         };
         window.addEventListener("scroll", setActive, { passive: true });
         window.addEventListener("resize", setActive);

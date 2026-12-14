@@ -350,3 +350,36 @@ html { scroll-padding-top: 24px; scroll-behavior: smooth; }
 .award-link { margin-left: 8px; font-size: 12px; color: var(--accent); }
 .award-org { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); }
 .award p { margin: 0 0 12px; font-size: 14px; color: var(--ink-soft); }
+
+/* ---------- horizontal header + sticky top nav (Dec 2026) ---------- */
+.layout { display: block; max-width: 1120px; padding-top: 48px; }
+html { scroll-padding-top: 72px; }
+.profile {
+  position: static; height: auto; min-height: 0;
+  flex-direction: row; align-items: center; gap: 28px;
+  padding: 0 0 28px; border-right: 0;
+}
+.avatar { width: 128px; height: 128px; flex: none; }
+.profile .name { margin-top: 0; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 14px; }
+.links li { margin: 0; }
+.location { margin: 10px 0 0; padding-top: 0; }
+.sidenav {
+  position: sticky; top: 0; z-index: 20;
+  margin: 0 0 28px; padding: 14px 0 16px;
+  background: color-mix(in srgb, var(--bg-top) 88%, transparent);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.sidenav-links { display: flex; flex-wrap: wrap; gap: 4px 30px; }
+.sidenav-links a { padding: 4px 0; }
+.sidenav-line { left: 0; right: 0; top: auto; bottom: 8px; width: auto; height: 1px; }
+.sidenav-trail {
+  left: 0; top: auto; bottom: 8px; width: 0; height: 1px;
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.sidenav-star { left: 0; top: auto; bottom: -1px; }
+@media (max-width: 760px) {
+  .layout { padding-top: 32px; }
+  .profile { flex-direction: column; align-items: flex-start; gap: 14px; border-bottom: 0; margin-bottom: 0; }
+  .sidenav-links { gap: 4px 18px; }
+}
